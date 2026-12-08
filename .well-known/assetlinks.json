@@ -1,1 +1,1 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.rahimovdmitriy_ux.twa","sha256_cert_fingerprints":["78:D0:84:7C:D4:E2:69:3C:53:C0:DD:8A:FC:E8:72:AF:83:0F:0C:7F:47:26:4A:F9:12:7B:04:BE:DF:D1:90:76"]}}]
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.rahimovdmitriy_ux.twa","sha256_cert_fingerprints":["01:FA:60:5B:75:0D:52:38:97:8C:77:CE:E7:D0:7B:F9:CB:2E:2F:D0:48:87:FA:E3:6D:BF:9A:59:42:6E:3E:74"]}}]
